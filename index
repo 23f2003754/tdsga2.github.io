@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+</head>
+<body>
+    <h1>Welcome to My Portfolio</h1>
+    <p>This showcases my data science work from IITM.</p>
+    
+    <!--email_off-->23f2003754@ds.study.iitm.ac.in<!--/email_off-->
+    
+    <h2>Projects</h2>
+    <ul>
+        <li>Project 1: Link to GitHub repo</li>
+        <li>Project 2: Description here</li>
+    </ul>
+</body>
+</html>
